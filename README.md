@@ -79,4 +79,4 @@ Head-to-head engineering comparisons: [Moen Flo vs. Phyn Plus 2nd Gen](https://w
 
 Independent plumbing-sizing and insurance underwriting reference dataset; not affiliated with State Farm, Chubb, PURE, Farmers, USAA, Amica, Nationwide, Travelers, Mercury, Moen, Phyn, YoLink, EcoNet, or Flume. Insurance mandates and protective-device credits vary by state and policy endorsement — confirm hardware eligibility in writing with your licensed insurance agent and follow local plumbing codes.
 
-MIT License. Last synced: `2026-12-22`.
+MIT License. Last synced: `2026-12-25`.
